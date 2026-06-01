@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Turfx – Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --green: #00e676;
+      --green-dim: #00c853;
+      --bg: #0a0f0a;
+      --surface: #111811;
+      --border: #1e2e1e;
+      --text: #e8f5e9;
+      --muted: #6a8f6a;
+      --accent: #00e676;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Background grid */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,230,118,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,230,118,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header {
+      position: relative;
+      z-index: 1;
+      padding: 60px 40px 40px;
+      border-bottom: 1px solid var(--border);
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      animation: fadeDown 0.7s ease both;
+    }
+
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 2.4rem;
+      letter-spacing: -1px;
+      color: var(--green);
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: var(--text);
+      opacity: 0.4;
+      font-weight: 400;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 100px;
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 60px 40px 100px;
+    }
+
+    .effective {
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 50px;
+      animation: fadeUp 0.6s 0.1s ease both;
+    }
+
+    section {
+      margin-bottom: 52px;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    section:nth-child(1) { animation-delay: 0.15s; }
+    section:nth-child(2) { animation-delay: 0.2s; }
+    section:nth-child(3) { animation-delay: 0.25s; }
+    section:nth-child(4) { animation-delay: 0.3s; }
+    section:nth-child(5) { animation-delay: 0.35s; }
+    section:nth-child(6) { animation-delay: 0.4s; }
+    section:nth-child(7) { animation-delay: 0.45s; }
+
+    .section-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      letter-spacing: -0.3px;
+    }
+
+    p {
+      color: #9ab89a;
+      font-size: 0.97rem;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+    }
+
+    ul li {
+      color: #9ab89a;
+      font-size: 0.97rem;
+      padding: 8px 0 8px 20px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-size: 0.85rem;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--green);
+      padding: 28px 32px;
+      border-radius: 4px;
+      margin-top: 16px;
+    }
+
+    .contact-card a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+      transition: opacity 0.2s;
+    }
+
+    .contact-card a:hover { opacity: 0.7; }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--border);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 30px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer p {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    footer .dot {
+      width: 6px;
+      height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.7); }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header, main, footer { padding-left: 24px; padding-right: 24px; }
+      .logo { font-size: 1.8rem; }
+      h2 { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Turfx<span> ·</span></div>
+  <div class="badge">Privacy Policy</div>
+</header>
+
+<main>
+  <p class="effective">Effective Date: June 1, 2025</p>
+
+  <section>
+    <div class="section-label">01 — Overview</div>
+    <h2>Your Privacy Matters</h2>
+    <p>Turfx ("we", "our", or "us") is a sports venue booking application. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application.</p>
+    <p>By using Turfx, you agree to the collection and use of information as described in this policy.</p>
+  </section>
+
+  <section>
+    <div class="section-label">02 — Data We Collect</div>
+    <h2>Information We Collect</h2>
+    <p>When you create an account or use our services, we may collect the following:</p>
+    <ul>
+      <li><strong>Name</strong> — to identify your account and bookings</li>
+      <li><strong>Email address</strong> — for account login and communication</li>
+      <li><strong>Profile photos</strong> — uploaded by you to personalize your account</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-label">03 — How We Use It</div>
+    <h2>How We Use Your Data</h2>
+    <p>We use the information we collect solely to:</p>
+    <ul>
+      <li>Create and manage your user account</li>
+      <li>Process and confirm sports venue bookings</li>
+      <li>Send booking confirmations and updates</li>
+      <li>Provide customer support when needed</li>
+    </ul>
+    <p>We do <strong>not</strong> sell, rent, or share your personal data with third parties for marketing purposes.</p>
+  </section>
+
+  <section>
+    <div class="section-label">04 — Data Storage</div>
+    <h2>Data Storage & Security</h2>
+    <p>Your data is securely stored on our servers. We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, or disclosure.</p>
+    <p>We retain your data only for as long as your account is active or as needed to provide our services.</p>
+  </section>
+
+  <section>
+    <div class="section-label">05 — Your Rights</div>
+    <h2>Your Rights</h2>
+    <ul>
+      <li>Request access to the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your account and associated data</li>
+      <li>Withdraw consent at any time by deleting your account</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-label">06 — Children</div>
+    <h2>Children's Privacy</h2>
+    <p>Turfx is not directed to children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us immediately.</p>
+  </section>
+
+  <section>
+    <div class="section-label">07 — Contact</div>
+    <h2>Contact Us</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please reach out:</p>
+    <div class="contact-card">
+      <a href="mailto:my01281105973@gmail.com">my01281105973@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><span class="dot"></span>Turfx · All rights reserved © 2025</p>
+  <p>Last updated: June 2025</p>
+</footer>
+
+</body>
+</html>
